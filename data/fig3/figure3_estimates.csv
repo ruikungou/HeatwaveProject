@@ -1,0 +1,8 @@
+quantity,source,phase,unit,estimate,low,high,interval,se,p_value,df,n_events,n_sites,step_c_days,label,intercept_35n,display_sd,min_lat,max_lat,cohort,inference
+GPP change,tower,event,g C m-2 per 10 degree-days,1.14863032911066,0.220898006151651,2.07636265206967,95% CI,0.46346816186959,0.0161311599032721,58,849,59,10.0,,,,,,,
+GPP change,tower,pre7,g C m-2 per 10 degree-days,-0.0141737572102426,-0.395630294891745,0.36728278047126,95% CI,0.190564622981445,0.940965791808148,58,849,59,10.0,,,,,,,
+GPP latitude slope,tower,event,GPP SD per degree north,0.0146895903240793,0.00661252294730105,0.0227666577008576,95% Wald CI,0.00412095274325422,0.000364397281852768,,849,59,,Tower GPP latitude slope,-0.0324131007269929,3.68216260146927,-37.422506,65.1237,controls4_min0_calibrated,Existing model-based two-sided normal Wald; nominal and conditional
+GPP crossing,satellite,,degrees north,38.05680355053277,35.5,41.0,simultaneous zero band,,,,,,,Satellite GPP,,,,,,
+GPP crossing,tower,,degrees north,37.2065353772229,29.8214354872354,44.5916352672105,delta-method CI,,,,,,,Tower GPP,,,,,,
+thermal shift crossing,gridded,,degrees north,32.412796151487726,31.0,34.0,simultaneous zero band,,,,,,,Satellite displacement,,,,,,
+thermal shift crossing,tower,,degrees north,37.6888768480908,34.316321931422,41.0614317647595,delta-method CI,,,,,,,Tower displacement,,,,,,
